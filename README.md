@@ -6,9 +6,7 @@
   <a href="mailto:j.martinhristov@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 <p align="center">
-A software engineering student based in Sofia, Bulgaria.<br>
-Interested in <b>software architecture</b> and <b>system design</b>, <b>DevOps</b>, cloud technologies, <b>CI/CD and automation</b>.<br>
-Learning by building: most of my projects start as university coursework and grow from there.
+A DevOps Engineer & a software engineering student based in Sofia, Bulgaria.<br>
 </p>
 
 ## 🛠️ Tech & Skills
